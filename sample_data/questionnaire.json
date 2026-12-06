@@ -1,0 +1,89 @@
+{
+  "title": "Illustrative workload and strain pulse survey",
+  "note": "ILLUSTRATIVE ONLY. These items were written for this sample data set. They are not a validated psychometric instrument and must not be used to assess individuals or to diagnose burnout.",
+  "scale": {
+    "min": 1,
+    "max": 5,
+    "labels": {
+      "1": "Strongly disagree",
+      "2": "Disagree",
+      "3": "Neither",
+      "4": "Agree",
+      "5": "Strongly agree"
+    }
+  },
+  "items": [
+    {
+      "id": "q1",
+      "subscale": "exhaustion",
+      "reverse": false,
+      "text": "At the end of a shift I feel physically worn out."
+    },
+    {
+      "id": "q2",
+      "subscale": "exhaustion",
+      "reverse": false,
+      "text": "I feel tired before my working day even starts."
+    },
+    {
+      "id": "q3",
+      "subscale": "exhaustion",
+      "reverse": false,
+      "text": "I need more time than I used to in order to recover after work."
+    },
+    {
+      "id": "q4",
+      "subscale": "disengagement",
+      "reverse": false,
+      "text": "I find it harder to stay interested in my work than I used to."
+    },
+    {
+      "id": "q5",
+      "subscale": "disengagement",
+      "reverse": false,
+      "text": "I go through my visits mechanically, without much thought."
+    },
+    {
+      "id": "q6",
+      "subscale": "disengagement",
+      "reverse": false,
+      "text": "I have been thinking about leaving this job."
+    },
+    {
+      "id": "q7",
+      "subscale": "workload_pressure",
+      "reverse": false,
+      "text": "My schedule does not leave enough time between visits."
+    },
+    {
+      "id": "q8",
+      "subscale": "workload_pressure",
+      "reverse": false,
+      "text": "I am regularly asked to pick up extra shifts at short notice."
+    },
+    {
+      "id": "q9",
+      "subscale": "workload_pressure",
+      "reverse": false,
+      "text": "I have more clients than I can care for properly."
+    },
+    {
+      "id": "q10",
+      "subscale": "lack_of_support",
+      "reverse": true,
+      "text": "My supervisor listens when I raise a scheduling concern."
+    },
+    {
+      "id": "q11",
+      "subscale": "lack_of_support",
+      "reverse": true,
+      "text": "I can get help quickly when a visit becomes difficult."
+    },
+    {
+      "id": "q12",
+      "subscale": "lack_of_support",
+      "reverse": true,
+      "text": "My schedule is shared early enough for me to plan my week."
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+staff_id,team,role,hire_date,contracted_weekly_hours
+S001,North,Home Health Aide,2021-03-15,40
+S002,North,Certified Nursing Assistant,2019-08-01,40
+S003,North,Home Health Aide,2023-05-22,32
+S004,North,Licensed Practical Nurse,2022-11-07,24
+S005,South,Home Health Aide,2020-02-10,40
+S006,South,Home Health Aide,2025-11-03,40
+S007,South,Certified Nursing Assistant,2024-06-17,40
+S008,South,Licensed Practical Nurse,2025-12-01,32
+S009,East,Home Health Aide,2018-04-09,40
+S010,East,Certified Nursing Assistant,2025-10-20,32
+S011,East,Home Health Aide,2022-01-31,40
+S012,East,Licensed Practical Nurse,2023-09-11,24
